@@ -1,0 +1,1 @@
+console.log("Cargando el dashboard de Hector...");
