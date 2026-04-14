@@ -1,1 +1,1 @@
-console.log("Cargando el dashboard de Hector...");
+console.log("Cargando el dashboard de Hector..."); XD
